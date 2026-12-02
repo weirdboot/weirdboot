@@ -35,7 +35,4 @@ I'm into physics, math, and algorithms — the kind of problems that make you th
 </div>
 
 ## Get in touch
-- [Telegram](https://t.me/weirdboot)
-- [LeetCode](https://leetcode.com/u/weirdboot/)
-- [YouTube](https://www.youtube.com/@weirdboot)
-- Discord `@weirdboot`
+[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discordapp.com/users/1568296984488706258) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@weirdboot) [![Telegram](https://img.shields.io/badge/Telegram-%2326A5E4.svg?logo=Telegram&logoColor=white)](https://t.me/weirdboot) [![LeetCode](https://img.shields.io/badge/LeetCode-%23FFA116.svg?logo=LeetCode&logoColor=white)](https://leetcode.com/u/weirdboot)
